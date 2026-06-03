@@ -1,0 +1,9 @@
+{
+  "description": "A fresh new approach to authentication, for individuals, businesses, schools, governments, cooperatives, and other organizations, built around subidentities instead of segmentation, and focused on privacy, security, and integrity",
+  "devDependencies": {
+    "zshy": "^0.7.0"
+  },
+  "name": "@portal-solutions/uauth",
+  "type": "module",
+  "workspaces": []
+}

@@ -1,0 +1,7 @@
+[workspace]
+members = []
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+description = "A fresh new approach to authentication, for individuals, businesses, schools, governments, cooperatives, and other organizations, built around subidentities instead of segmentation, and focused on privacy, security, and integrity"
